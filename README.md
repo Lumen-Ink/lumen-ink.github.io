@@ -1,6 +1,6 @@
 # Lumen Website
 
-Website von Lumen.
+Website von Lumen, veröffentlicht mit GitHub Pages: <https://lumen-ink.github.io/> (Branch `main`).
 
 Statisches HTML/CSS mit wenig JavaScript, ohne Build: `index.html` per Doppelklick öffnen.
 
