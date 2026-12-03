@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lumen Launcher – Features</title>
+  <meta name="description" content="Features of Lumen Launcher for Android 10 and later. Pre-release version, installed as an APK file.">
+  <meta name="theme-color" content="#161616">
+  <link rel="icon" href="../assets/img/lumen.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script src="../assets/js/downloads.js" defer></script>
+  <script src="../assets/js/lumen.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#inhalt">Skip to content</a>
+  <header class="wrap top">
+    <a class="brand" href="index.html" aria-label="lumen, to the home page"><img src="../assets/img/lumen.svg" alt="" width="40" height="40">lumen</a>
+    <nav aria-label="Main menu">
+      <ul class="nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="launcher.html" aria-current="page">Launcher</a></li>
+        <li><a href="telefon.html">Phone</a></li>
+      </ul>
+    </nav>
+    <a class="lang" href="../launcher.html" lang="de" hreflang="de">Deutsch</a>
+  </header>
+
+  <main id="inhalt" class="wrap stack" tabindex="-1">
+
+    <section class="plate orange split" aria-labelledby="h-top">
+      <div>
+        <p class="label">lumen · launcher</p>
+        <h1 id="h-top">Lumen Launcher</h1>
+        <p class="lead">A launcher for Android 10 and later: your home screen with a clock in colour bands, an app stack, search and tools.</p>
+        <p class="lead soft">A pre-release version. Not in any store, installed as an APK file. The app’s interface is currently in German.</p>
+        <p class="lead soft">*“New” means: built and tested in code, but not yet confirmed on a device.</p>
+        <p class="download" data-download="launcher" data-name="Lumen Launcher"><span class="soon">Lumen Launcher download: coming soon</span></p>
+        <noscript><p class="download-note">The download button needs JavaScript.</p></noscript>
+        <p class="download-note">For an APK from the browser, Android asks for your permission before installing.</p>
+      </div>
+      <figure class="device" data-clock id="phone-view">
+        <div class="phone" id="phone">
+          <div class="screen">
+            <span class="band band1" data-top aria-hidden="true">12</span>
+            <span class="band band2" data-bottom aria-hidden="true">00</span>
+            <span class="door">
+              <strong data-date>Date</strong>
+              <span>Weather</span>
+              <span>Network</span>
+              <span>Bluetooth devices</span>
+              <span>Next event</span>
+              <span class="hint">↑ Swipe up to open</span>
+            </span>
+          </div>
+        </div>
+        <p class="sr" data-say>The drawn clock shows the example 12:00.</p>
+        <p class="sr" data-status role="status"></p>
+        <button type="button" class="btn toggle needs-js" data-toggle>Show date</button>
+        <figcaption>Our own simplified drawing, with translated labels. Not a screenshot.</figcaption>
+      </figure>
+    </section>
+
+    <section class="plate lavender" aria-labelledby="h-home">
+      <p class="label">lumen · home</p>
+      <h2 id="h-home">Home screen</h2>
+      <p class="lead">The clock sits in large colour bands. Tap to switch between time, date and battery.</p>
+      <ul class="cards">
+        <li><h3>At a glance</h3><p>Weather, network, next event and Bluetooth devices.</p></li>
+        <li><h3>Gestures</h3><p>You can also use the launcher with gestures.</p></li>
+        <li><span class="tag new">New*</span><h3>Idle screen</h3><p>An Android screen saver with clock, alarm and music. At night it shows a dark clock.</p></li>
+      </ul>
+    </section>
+
+    <section class="plate lime" aria-labelledby="h-apps">
+      <p class="label">lumen · apps</p>
+      <h2 id="h-apps">App stack</h2>
+      <p class="lead">Your apps sit on coloured slabs.</p>
+      <ul class="slabs" aria-label="Slabs in the app stack (drawing)">
+        <li class="orange">Watch</li>
+        <li class="lavender">Talk</li>
+        <li class="lime" style="outline:1.6px solid var(--ink);outline-offset:-1.6px">Make</li>
+        <li class="sky">Play</li>
+        <li class="cream">System</li>
+      </ul>
+      <ul class="cards">
+        <li><h3>Hide and lock</h3><p>You can hide and lock apps. The lock applies when you open them through Lumen.</p></li>
+      </ul>
+    </section>
+
+    <section class="plate sky" aria-labelledby="h-search">
+      <p class="label">lumen · search</p>
+      <h2 id="h-search">Search</h2>
+      <p class="lead">One field for apps, the web, contacts and more.</p>
+      <ul class="cards">
+        <li><h3>Calculate and convert</h3><p>For example <span lang="de">“15 % von 80”</span> (15% of 80). Units too.</p></li>
+        <li><h3>Quick commands</h3><p>For example <span lang="de">“WLAN aus”</span> (Wi-Fi off) or <span lang="de">“Timer 10 min”</span>.</p></li>
+        <li><span class="tag new">New*</span><h3>Find even more</h3><p>Notes, tasks, events, routines, plus Lumen and Android settings.</p></li>
+      </ul>
+    </section>
+
+    <section class="plate cream" aria-labelledby="h-control">
+      <p class="label">lumen · controls</p>
+      <h2 id="h-control">Controls and notifications</h2>
+      <p class="lead">Pull either one down from the top in the launcher.</p>
+      <ul class="cards">
+        <li><h3>Controls</h3><p>Tiles you can arrange, plus brightness, volume levels and tools.</p></li>
+        <li><h3>Notifications</h3><p>You see your notifications right inside Lumen. To do that, you turn this on and give Lumen notification access.</p></li>
+        <li><span class="tag new">New*</span><h3>Reply</h3><p>Reply right there and use action buttons.</p></li>
+        <li><span class="tag">Needs Shizuku</span><h3>Hotspot tile</h3><p>Hotspot with a QR code.</p></li>
+        <li><span class="tag">Needs Shizuku</span><h3>Power menu</h3><p>Plus a lock animation.</p></li>
+      </ul>
+    </section>
+
+    <section class="plate lavender" aria-labelledby="h-tools">
+      <p class="label">lumen · tools</p>
+      <h2 id="h-tools">Tools</h2>
+      <ul class="cards">
+        <li><h3>Notes and voice notes</h3><p>Both are stored only on the phone.</p></li>
+        <li><h3>Time</h3><p>Timer, stopwatch and calendar.</p></li>
+        <li><h3>Planning</h3><p>“Today”, tasks and habits.</p></li>
+        <li><h3>Calculator and system</h3><p>A calculator with history and a system monitor.</p></li>
+        <li><h3>QR scanner</h3><p>Reads codes on the phone itself.</p></li>
+        <li><h3>Podcasts</h3><p>A built-in podcast player.</p></li>
+        <li><h3>LocalSend</h3><p>Share files over Wi-Fi.</p></li>
+      </ul>
+    </section>
+
+    <section class="plate lime" aria-labelledby="h-routines">
+      <p class="label">lumen · routines</p>
+      <h2 id="h-routines">Routines</h2>
+      <p class="lead">You set the rule, Lumen does the rest.</p>
+      <ul class="cards">
+        <li><h3>When</h3><p>What triggers the routine.</p></li>
+        <li><h3>Only if</h3><p>Which condition has to apply.</p></li>
+        <li><h3>Then</h3><p>What happens, including several actions. Some need Shizuku.</p></li>
+      </ul>
+    </section>
+
+    <section class="plate orange" aria-labelledby="h-themes">
+      <p class="label">lumen · themes</p>
+      <h2 id="h-themes">Themes</h2>
+      <p class="lead">Six themes, plus seasonal themes with their own decorations.</p>
+      <div class="needs-js">
+        <p class="lead soft">Pick one and the drawn clock above takes on its colours.</p>
+        <div class="themes" role="group" aria-label="Theme of the drawing">
+          <button type="button" data-theme-colors="orange lavender lime" aria-pressed="true"><span class="swatch" aria-hidden="true"><i style="background:var(--orange)"></i><i style="background:var(--lavender)"></i><i style="background:var(--lime)"></i></span><span lang="de">Abendrot</span></button>
+          <button type="button" data-theme-colors="sky cream orange" aria-pressed="false"><span class="swatch" aria-hidden="true"><i style="background:var(--sky)"></i><i style="background:var(--cream)"></i><i style="background:var(--orange)"></i></span><span lang="de">Lagune</span></button>
+          <button type="button" data-theme-colors="lime sky lavender" aria-pressed="false"><span class="swatch" aria-hidden="true"><i style="background:var(--lime)"></i><i style="background:var(--sky)"></i><i style="background:var(--lavender)"></i></span><span lang="de">Zitrus</span></button>
+          <button type="button" data-theme-colors="lavender cream sky" aria-pressed="false"><span class="swatch" aria-hidden="true"><i style="background:var(--lavender)"></i><i style="background:var(--cream)"></i><i style="background:var(--sky)"></i></span><span lang="de">Pastell</span></button>
+          <button type="button" data-theme-colors="cream orange lavender" aria-pressed="false"><span class="swatch" aria-hidden="true"><i style="background:var(--cream)"></i><i style="background:var(--orange)"></i><i style="background:var(--lavender)"></i></span><span lang="de">Papaya</span></button>
+          <button type="button" data-theme-colors="lime lavender orange" aria-pressed="false"><span class="swatch" aria-hidden="true"><i style="background:var(--lime)"></i><i style="background:var(--lavender)"></i><i style="background:var(--orange)"></i></span><span lang="de">Wiese</span></button>
+        </div>
+        <div class="btns"><a class="btn" href="#phone-view">Back to the drawing</a></div>
+      </div>
+    </section>
+
+    <section class="plate night" aria-labelledby="h-data">
+      <p class="label">lumen · network</p>
+      <h2 id="h-data">Data and network</h2>
+      <p class="lead">The dependencies include no analytics or advertising libraries.</p>
+      <p class="lead">The launcher still connects to the network, for example for weather (via Open-Meteo) and podcasts.</p>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <p>lumen</p>
+    <p>Weather data: <a href="https://open-meteo.com/">Open-Meteo.com</a> (CC BY 4.0)</p>
+    <p><a href="../assets/fonts/OFL.txt">Font Archivo Black: SIL Open Font License (license text)</a></p>
+  </footer>
+</body>
+</html>
