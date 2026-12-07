@@ -10,25 +10,17 @@ Statisches HTML/CSS mit wenig JavaScript, ohne Build: `index.html` per Doppelkli
 | `index.html`, `launcher.html`, `telefon.html`, `tastatur.html` | Seiten auf Deutsch |
 | `en/` | dieselben Seiten auf Englisch |
 | `assets/css/style.css` | gesamtes Design |
-| `assets/js/downloads.js` | Download-Angaben (einzige Stelle) |
-| `assets/js/lumen.js` | Uhr-Zeichnung, Anzeige der Downloads, Theme-Wahl |
+| `assets/js/downloads.js` | Holt die neueste APK aus den GitHub Releases |
+| `assets/js/lumen.js` | Uhr-Zeichnung, Theme-Wahl |
 | `assets/fonts/` | Archivo Black und Lizenztext (SIL OFL 1.1) |
 | `assets/img/lumen.svg` | App-Zeichen |
 | `LICENSE`, `NOTICE` | Lizenz des Website-Codes |
 
-## Downloads eintragen
-Alles steht in `assets/js/downloads.js`, je Produkt (`launcher`, `telefon`):
-
-| Feld | Inhalt |
-|---|---|
-| `url` | `https://github.com/Lumen-Ink/<repo>/releases/download/<tag>/<datei>.apk` |
-| `prerelease` | `true` zeigt „Vorabversion“ |
-| `file` | Dateiname, genau wie am Ende der `url` |
-| `sha256` | SHA-256 der Datei (64 Hex-Zeichen) |
-
-Der Knopf lädt die APK direkt und erscheint auf allen Seiten in beiden Sprachen. Andere Adressen werden
-nicht angezeigt: Dann bleibt „bald verfügbar“, ebenso ohne JavaScript. Tag und Dateiname dürfen nur
-Buchstaben, Ziffern, `.`, `_`, `-` und `+` enthalten.
+## Downloads
+`assets/js/downloads.js` fragt beim Laden die GitHub Releases von `Lumen-Ink/launcher`, `phone` und
+`keyboard` ab und verlinkt die APK des neuesten Releases, auch von Vorabversionen. Ein neues Release
+braucht nur die angehängte `.apk` (und `SHA256SUMS`), an der Website ist nichts zu ändern.
+Ohne JavaScript oder ohne Antwort von GitHub führt der Knopf zur Release-Seite des Repos.
 
 ## Lizenz
 Der Website-Code steht unter der Apache License 2.0 (`LICENSE`, `NOTICE`). Die Schrift Archivo Black
@@ -40,4 +32,4 @@ bleibt unter der SIL Open Font License 1.1 (`assets/fonts/OFL.txt`).
   und die Texte in `assets/js/lumen.js` hinzufügen.
 
 ## Regeln
-Nur belegte Aussagen, keine externen Ressourcen, keine Screenshots vom Handy.
+Nur belegte Aussagen, keine externen Ressourcen (Ausnahme: Abfrage der GitHub Releases für die Downloads), keine Screenshots vom Handy.
