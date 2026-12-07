@@ -102,9 +102,11 @@ html:not(.js) .needs-js{display:none}
 
 @media (max-width:419px){
   .top{padding-inline:16px}
-  .nav{width:100%}
+}
+/* Vier Menü-Einträge: schmal als 2×2 in eigener Zeile. */
+@media (max-width:519px){
   .top nav{order:3;width:100%}
-  .nav li{flex:1}
+  .nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
   .nav a{justify-content:center;padding:0 8px}
 }
 @media (prefers-reduced-motion:reduce){

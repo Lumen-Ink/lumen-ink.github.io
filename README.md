@@ -7,7 +7,7 @@ Statisches HTML/CSS mit wenig JavaScript, ohne Build: `index.html` per Doppelkli
 ## Aufbau
 | Pfad | Inhalt |
 |---|---|
-| `index.html`, `launcher.html`, `telefon.html` | Seiten auf Deutsch |
+| `index.html`, `launcher.html`, `telefon.html`, `tastatur.html` | Seiten auf Deutsch |
 | `en/` | dieselben Seiten auf Englisch |
 | `assets/css/style.css` | gesamtes Design |
 | `assets/js/downloads.js` | Download-Angaben (einzige Stelle) |
